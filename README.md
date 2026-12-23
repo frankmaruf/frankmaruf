@@ -7,6 +7,8 @@
 
 I work mainly with **Python, Django, Django REST Framework and PostgreSQL**, and with **PHP and Laravel**. For the desktop I use **Rust** with Slint and Tauri. Based in Bangladesh.
 
+**Currently building:** [Anuvox](https://github.com/frankmaruf/anuvox), a video player that dubs films. The first Windows preview is out; dubbing works on Linux and is not on Windows yet.
+
 <p>
 <a href="https://github.com/frankmaruf/anuvox"><img src="assets/anuvox-v2.webp" width="32.5%" alt="Anuvox: choosing a Bengali, Hindi or English dub while a film plays"></a>
 <a href="https://github.com/frankmaruf/assetdesk"><img src="assets/assetdesk-v2.webp" width="32.5%" alt="AssetDesk: dashboard in the dark theme"></a>
@@ -31,7 +33,7 @@ Employees raise requests, IT works the queue, procurement orders and hands over.
 - **Solution:** business rules live in a service layer, with database transactions and row locks.
 - **Result:** a replacement completes fully or not at all, and every device keeps its whole history.
 
-`Python` `Django` `DRF` `PostgreSQL` &nbsp; [Specification](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/SPECIFICATION.md) · [Design decisions](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/DECISIONS.md) · [ER diagram](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/ERD.md)
+`Python` `Django` `DRF` `PostgreSQL` &nbsp; [Specification](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/SPECIFICATION.md) · [ER diagram](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/ERD.md)
 
 ### [EyeCare](https://github.com/frankmaruf/EyeCare): a break reminder for tired eyes
 
@@ -42,6 +44,24 @@ Every 20 minutes, look 20 feet away for 20 seconds. Runs on Linux, Windows and m
 - **Result:** about 44 MB.
 
 `Rust` `Slint` `Tauri` `TypeScript` &nbsp; [Native source](https://github.com/frankmaruf/EyeCare/tree/HEAD/native) · [Download](https://github.com/frankmaruf/EyeCare/releases/latest)
+
+<details>
+<summary><b>Earlier work in Laravel, Django and FastAPI</b></summary>
+<br>
+
+- [Admin-Microservices](https://github.com/frankmaruf/Admin-Microservices): a Laravel monolith split into microservices, with React and Next.js frontends
+- [permissions_based_history_tracking](https://github.com/frankmaruf/permissions_based_history_tracking): change history with permissions, in Laravel
+- [course-learning-platform](https://github.com/frankmaruf/course-learning-platform): teachers publish courses and students enroll, in Django
+- [FastAPIUserAuth](https://github.com/frankmaruf/FastAPIUserAuth): user authentication, in FastAPI
+
+</details>
+
+### How I work
+
+- **Write it down first.** Projects start from written requirements, like [this one for Anuvox](https://github.com/frankmaruf/anuvox/blob/HEAD/anuvox-requirements.md).
+- **Measure, then choose.** Anuvox's design came out of [early experiments](https://github.com/frankmaruf/anuvox/blob/HEAD/M0-results.md), not guesses.
+- **Record the why.** AssetDesk keeps [a log of design decisions](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/DECISIONS.md) with a reason for each.
+- **Test what users do.** Tests cover whole flows, such as replacing a device or seeking in a film.
 
 ### Also in my toolbox
 
