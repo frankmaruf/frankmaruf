@@ -1,16 +1,16 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Md. Abdullah Al Maruf. Backend developer who also ships Rust desktop apps.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark-v2.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-mobile-light-v2.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-v2.svg">
+  <img src="assets/hero-light-v2.svg" width="100%" alt="Md. Abdullah Al Maruf. Backend developer who also ships Rust desktop apps.">
 </picture>
 
 I work mainly with **Python, Django, Django REST Framework and PostgreSQL**, and with **PHP and Laravel**. For the desktop I use **Rust** with Slint and Tauri. Based in Bangladesh.
 
 <p>
-<a href="https://github.com/frankmaruf/anuvox"><img src="assets/anuvox.webp" width="32.5%" alt="Anuvox: choosing a Bengali, Hindi or English dub while a film plays"></a>
-<a href="https://github.com/frankmaruf/assetdesk"><img src="assets/assetdesk.webp" width="32.5%" alt="AssetDesk: dashboard in the dark theme"></a>
-<a href="https://github.com/frankmaruf/EyeCare"><img src="assets/eyecare.webp" width="32.5%" alt="EyeCare: floating countdown to the next break"></a>
+<a href="https://github.com/frankmaruf/anuvox"><img src="assets/anuvox-v2.webp" width="32.5%" alt="Anuvox: choosing a Bengali, Hindi or English dub while a film plays"></a>
+<a href="https://github.com/frankmaruf/assetdesk"><img src="assets/assetdesk-v2.webp" width="32.5%" alt="AssetDesk: dashboard in the dark theme"></a>
+<a href="https://github.com/frankmaruf/EyeCare"><img src="assets/eyecare-v2.webp" width="32.5%" alt="EyeCare: floating countdown to the next break"></a>
 </p>
 
 ### [Anuvox](https://github.com/frankmaruf/anuvox): a video player that dubs films while you watch
