@@ -2,57 +2,53 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Md. Abdullah Al Maruf. I build desktop apps in Rust and web platforms in Django.">
+  <img src="assets/hero-light.svg" width="100%" alt="Md. Abdullah Al Maruf. Backend developer who also ships Rust desktop apps.">
 </picture>
 
-<br>
+I work mainly with **Python, Django, Django REST Framework and PostgreSQL**, and with **PHP and Laravel**. For the desktop I use **Rust** with Slint and Tauri. Based in Bangladesh.
 
-Backend developer from Bangladesh. I take products from database to interface. Three recent ones:
+<p>
+<a href="https://github.com/frankmaruf/anuvox"><img src="assets/anuvox.webp" width="32.5%" alt="Anuvox: choosing a Bengali, Hindi or English dub while a film plays"></a>
+<a href="https://github.com/frankmaruf/assetdesk"><img src="assets/assetdesk.webp" width="32.5%" alt="AssetDesk: dashboard in the dark theme"></a>
+<a href="https://github.com/frankmaruf/EyeCare"><img src="assets/eyecare.webp" width="32.5%" alt="EyeCare: floating countdown to the next break"></a>
+</p>
 
-<br>
+### [Anuvox](https://github.com/frankmaruf/anuvox): a video player that dubs films while you watch
 
-<a href="https://github.com/frankmaruf/anuvox"><img src="assets/anuvox.webp" width="100%" alt="Anuvox playing a film, with a menu to dub it in Bengali, Hindi or English"></a>
+It recognizes the speech, translates it and speaks it in Bengali, Hindi or English.
 
-## [Anuvox](https://github.com/frankmaruf/anuvox)
+- **Hard part:** keeping the new voice on the picture through seeks, pauses and speed changes.
+- **Solution:** every line is scheduled against the player's own clock, never chained after the line before it.
+- **Result:** dubbed lines land 7 to 11 ms from the film, with no drift over a 10 minute test.
 
-**A video player that dubs films into your language while you watch.** It recognizes the speech, translates it and speaks it in Bengali, Hindi or English, in time with the picture. It can also run with no account and no internet.
+`Rust` `Slint` `mpv` `llama.cpp` &nbsp; [Sync measurements](https://github.com/frankmaruf/anuvox/blob/HEAD/M2-progress.md#tests) · [Download](https://github.com/frankmaruf/anuvox/releases)
 
-`Rust` `Slint` `mpv` `llama.cpp` &nbsp; [Download](https://github.com/frankmaruf/anuvox/releases) for Linux, with a Windows preview
+### [AssetDesk](https://github.com/frankmaruf/assetdesk): IT assets, service desk and procurement in one place
 
-<br>
+Employees raise requests, IT works the queue, procurement orders and hands over.
 
-<a href="https://github.com/frankmaruf/EyeCare"><img src="assets/eyecare.webp" width="100%" alt="EyeCare break screen saying look about 20 feet away, next to its floating countdown widget"></a>
+- **Hard part:** replacing one laptop changes the stock, the assignment and the ticket together.
+- **Solution:** business rules live in a service layer, with database transactions and row locks.
+- **Result:** a replacement completes fully or not at all, and every device keeps its whole history.
 
-## [EyeCare](https://github.com/frankmaruf/EyeCare)
+`Python` `Django` `DRF` `PostgreSQL` &nbsp; [Specification](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/SPECIFICATION.md) · [Design decisions](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/DECISIONS.md) · [ER diagram](https://github.com/frankmaruf/assetdesk/blob/HEAD/docs/ERD.md)
 
-**A break reminder that protects your eyes.** Every 20 minutes, look 20 feet away for 20 seconds. I built it with Tauri, then again in native Rust, taking memory use from about 600 MB to about 44 MB.
+### [EyeCare](https://github.com/frankmaruf/EyeCare): a break reminder for tired eyes
 
-`Rust` `Tauri` `Slint` `TypeScript` &nbsp; [Download](https://github.com/frankmaruf/EyeCare/releases/latest) for Linux, Windows and macOS
+Every 20 minutes, look 20 feet away for 20 seconds. Runs on Linux, Windows and macOS.
 
-<br>
+- **Hard part:** the first version ran in a webview and used about 600 MB of memory, a lot for a timer.
+- **Solution:** I rebuilt it as a native app in Rust and Slint.
+- **Result:** about 44 MB.
 
-<a href="https://github.com/frankmaruf/assetdesk"><img src="assets/assetdesk.webp" width="100%" alt="AssetDesk dashboard in its light and dark themes"></a>
+`Rust` `Slint` `Tauri` `TypeScript` &nbsp; [Native source](https://github.com/frankmaruf/EyeCare/tree/HEAD/native) · [Download](https://github.com/frankmaruf/EyeCare/releases/latest)
 
-## [AssetDesk](https://github.com/frankmaruf/assetdesk)
+### Also in my toolbox
 
-**IT assets, service desk and procurement in one place.** Employees raise requests, IT works the queue, procurement orders and hands over. Every device keeps its full history, from purchase to retirement.
+FastAPI, MySQL, MongoDB, Redis, Docker, Nginx, GitHub Actions, React, Next.js
 
-`Python` `Django` `Django REST Framework` `PostgreSQL` &nbsp; [See the screenshots](https://github.com/frankmaruf/assetdesk#screenshots)
+### Contact
 
-<br>
-
-## What I work with
-
-- **Backend**: Python, Django, Django REST Framework, FastAPI, PHP, Laravel
-- **Desktop**: Rust, Slint, Tauri
-- **Data**: PostgreSQL, MySQL, MongoDB, Redis
-- **Frontend**: TypeScript, React, Next.js
-- **Infrastructure**: Docker, Linux, Nginx, GitHub Actions
-
-## Let's build something
-
-Open to collaborations on Django, Laravel and API-driven projects.
-
-**[thefrankmaruf@gmail.com](mailto:thefrankmaruf@gmail.com)** &nbsp;·&nbsp; [X / Twitter](https://twitter.com/thefrankmaruf) &nbsp;·&nbsp; [CodeSandbox](https://codesandbox.io/u/frankmaruf)
+Open to collaborations on Django, Laravel and API-driven projects: **[thefrankmaruf@gmail.com](mailto:thefrankmaruf@gmail.com)** · [X / Twitter](https://twitter.com/thefrankmaruf) · [CodeSandbox](https://codesandbox.io/u/frankmaruf)
 
 <sub>Film in the Anuvox picture: <i>Tears of Steel</i>, (CC) Blender Foundation | mango.blender.org, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>, cropped.</sub>
